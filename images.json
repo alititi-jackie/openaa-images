@@ -261,6 +261,20 @@
   {
     "category": "news",
     "categoryName": "新闻图片",
+    "filename": "thanksgiving-thank-you-letter-2.webp",
+    "path": "img/news/thanksgiving-thank-you-letter-2.webp",
+    "url": "https://img.openaa.com/img/news/thanksgiving-thank-you-letter-2.webp"
+  },
+  {
+    "category": "news",
+    "categoryName": "新闻图片",
+    "filename": "thanksgiving-thank-you-letter.webp",
+    "path": "img/news/thanksgiving-thank-you-letter.webp",
+    "url": "https://img.openaa.com/img/news/thanksgiving-thank-you-letter.webp"
+  },
+  {
+    "category": "news",
+    "categoryName": "新闻图片",
     "filename": "thanksgiving-week-nyc-guide.webp",
     "path": "img/news/thanksgiving-week-nyc-guide.webp",
     "url": "https://img.openaa.com/img/news/thanksgiving-week-nyc-guide.webp"
