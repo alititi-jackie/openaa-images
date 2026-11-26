@@ -254,6 +254,13 @@
   {
     "category": "news",
     "categoryName": "新闻图片",
+    "filename": "snap-work-requirements-ny.webp",
+    "path": "img/news/snap-work-requirements-ny.webp",
+    "url": "https://img.openaa.com/img/news/snap-work-requirements-ny.webp"
+  },
+  {
+    "category": "news",
+    "categoryName": "新闻图片",
     "filename": "thanksgiving-week-nyc-guide.webp",
     "path": "img/news/thanksgiving-week-nyc-guide.webp",
     "url": "https://img.openaa.com/img/news/thanksgiving-week-nyc-guide.webp"
