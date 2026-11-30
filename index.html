@@ -544,16 +544,49 @@
       .cat-scroll-btn { display: flex; }
     }
   </style>
+<style>
+/* OpenAA family header (tools-style) + unified footer */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);border-bottom:1px solid #e5e7eb;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.header-inner{box-sizing:border-box;width:100%;max-width:1040px;min-height:56px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.site-header .brand{display:flex;align-items:center;gap:10px;color:#0f172a;text-decoration:none;flex:none;min-width:0}
+.site-header .brand img{display:block;width:34px;height:34px;border-radius:50%;flex:none}
+.site-header .brand>span{display:flex;align-items:center;gap:7px;white-space:nowrap;min-width:0}
+.site-header .brand b{font-size:19px;letter-spacing:-.5px;line-height:1;font-weight:800;color:#111}
+.site-header .brand em{font-style:normal;color:#2563eb}
+.site-header .brand .brand-dot{width:4px;height:4px;border-radius:50%;background:#9ca3af;flex:none}
+.site-header .brand small{font-size:13px;color:#6b7280;font-weight:400;line-height:1.3;white-space:nowrap}
+.site-header .header-actions{display:flex;flex:none;align-items:center;gap:6px}
+.site-header .share-button{box-sizing:border-box;width:44px;height:44px;border:1px solid transparent;border-radius:10px;background:transparent;display:inline-flex;align-items:center;justify-content:center;color:#52525b;flex:none;cursor:pointer;padding:0;text-decoration:none;transition:color .15s,border-color .15s}
+.site-header .share-button:hover{color:#2563eb;border-color:#e5e7eb}
+.site-header .share-button svg{width:20px;height:20px;display:block}
+@media (max-width:760px){.header-inner{box-sizing:border-box;gap:8px;padding:8px 12px}.site-header .brand{gap:8px}.site-header .brand img{width:32px;height:32px}.site-header .brand>span{gap:6px}.site-header .brand b{font-size:18px}.site-header .brand small{font-size:12px}.site-header .header-actions{gap:2px}}
+@media (max-width:360px){.header-inner{box-sizing:border-box;gap:6px;padding-left:10px;padding-right:10px}.site-header .brand{gap:6px}.site-header .brand>span{gap:5px}.site-header .brand b{font-size:17px}.site-header .brand small{font-size:11px}}
+.sites-wrap{position:relative;display:flex}
+.sites-menu{position:absolute;right:0;top:50px;width:136px;padding:6px;background:#fff;border:1px solid #e4e4e7;border-radius:12px;box-shadow:0 4px 14px rgba(32,33,36,.12);z-index:120}
+.sites-menu[hidden]{display:none}
+.sites-menu a{display:flex;align-items:center;min-height:38px;padding:0 10px;border-radius:8px;color:#27272a;font-size:13px;text-decoration:none;white-space:nowrap}
+.sites-menu a:hover,.sites-menu a:focus-visible{background:#f4f4f5;outline:none}
+.uft{margin-top:48px;border-top:1px solid #e5e7eb;padding:24px 16px 28px;text-align:center;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;line-height:1.75;color:#6b7280;background:#fff}
+.uft-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 20px;margin:0 0 12px;font-size:14px}
+.uft-row a{color:#374151;text-decoration:none;font-weight:400}
+.uft-copy{margin:0;font-size:12px;color:#6b7280}
+</style>
+<style>.cat-wrap{top:61px}</style>
 </head>
 <body>
 
 <!-- ── Header ──────────────────────────────────────────────────────── -->
-<header class="header">
-  <a class="header-logo" href="https://openaa.com/">
-    <img src="logo.png" alt="OpenAA Logo" onerror="this.style.display='none'" />
-    <span>OpenAA 图片库</span>
-  </a>
-  <a class="header-back" href="https://ny.openaa.com/">返回 OpenAA</a>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/" aria-label="OpenAA 图片库">
+      <img src="https://img.openaa.com/logo.png" width="34" height="34" alt="OpenAA" />
+      <span class="brand-name"><b><em>Open</em>AA</b><i class="brand-dot" aria-hidden="true"></i><small>图片库</small></span>
+    </a>
+    <div class="header-actions">
+      <div class="sites-wrap"><button class="share-button" type="button" data-sites-btn aria-label="OpenAA 家族站点" title="OpenAA 家族站点" aria-expanded="false" aria-controls="sitesMenu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg></button><nav class="sites-menu" id="sitesMenu" aria-label="OpenAA 家族站点" hidden><a href="https://openaa.com/" target="_blank" rel="noopener">OpenAA</a><a href="https://go.openaa.com/" target="_blank" rel="noopener">Go导航</a><a href="https://en.openaa.com/" target="_blank" rel="noopener">EN英语</a><a href="https://dmv.openaa.com/" target="_blank" rel="noopener">DMV题库</a><a href="https://tools.openaa.com/" target="_blank" rel="noopener">Tools工具</a><a href="https://number.openaa.com/" target="_blank" rel="noopener">Number手机靓号</a></nav></div>
+      <button class="share-button" type="button" data-share aria-label="分享" title="分享"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4"></path><path d="m8.7 13.3 6.6 4.4"></path></svg></button>
+    </div>
+  </div>
 </header>
 
 <!-- ── Category nav ────────────────────────────────────────────────── -->
@@ -577,14 +610,9 @@
 </main>
 
 <!-- ── Desktop footer ───────────────────────────────────────────────── -->
-<footer class="site-footer" id="siteFooter">
-  <a href="https://openaa.com/">首页</a>
-  <a href="https://ny.openaa.com/news">新闻</a>
-  <a href="https://ny.openaa.com/navigation">导航</a>
-  <strong style="color:var(--primary)">图片库</strong>
-  <a href="https://ny.openaa.com/profile">我的</a>
-  <span style="color:var(--border)">|</span>
-  <span>© 2025 OpenAA</span>
+<footer class="uft">
+  <nav class="uft-row" aria-label="OpenAA 家族站点"><a href="https://openaa.com/" target="_blank" rel="noopener">OpenAA</a><a href="https://go.openaa.com/" target="_blank" rel="noopener">Go导航</a><a href="https://en.openaa.com/" target="_blank" rel="noopener">EN英语</a><a href="https://dmv.openaa.com/" target="_blank" rel="noopener">DMV题库</a><a href="https://tools.openaa.com/" target="_blank" rel="noopener">Tools工具</a><a href="https://number.openaa.com/" target="_blank" rel="noopener">Number手机靓号</a></nav>
+  <p class="uft-copy">© 2026 OpenAA · 图片库 · 华人 OpenAA 图片资源</p>
 </footer>
 
 <!-- ── Detail overlay ───────────────────────────────────────────────── -->
@@ -1012,6 +1040,10 @@
   backTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 
 })();
+</script>
+<script>
+(function(){var b=document.querySelector('[data-sites-btn]'),m=document.getElementById('sitesMenu');if(!b||!m)return;function close(){m.hidden=true;b.setAttribute('aria-expanded','false')}b.addEventListener('click',function(e){e.stopPropagation();var open=m.hidden;m.hidden=!open;b.setAttribute('aria-expanded',String(open))});document.addEventListener('click',function(e){if(!m.hidden&&!m.contains(e.target))close()});document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});m.addEventListener('click',function(e){if(e.target.closest('a'))close()})})();
+(function(){document.querySelectorAll('[data-share]').forEach(function(btn){btn.addEventListener('click',function(){var data={title:document.title,text:document.title,url:location.href};if(navigator.share){navigator.share(data).catch(function(){});}else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).catch(function(){});}});});})();
 </script>
 </body>
 </html>

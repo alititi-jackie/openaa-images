@@ -683,46 +683,62 @@
       .back-top { right: 14px; }
     }
   </style>
+<style>
+/* OpenAA family header (tools-style) + unified footer */
+.site-header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.94);border-bottom:1px solid #e5e7eb;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif}
+.header-inner{box-sizing:border-box;width:100%;max-width:1040px;min-height:56px;margin:0 auto;padding:8px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.site-header .brand{display:flex;align-items:center;gap:10px;color:#0f172a;text-decoration:none;flex:none;min-width:0}
+.site-header .brand img{display:block;width:34px;height:34px;border-radius:50%;flex:none}
+.site-header .brand>span{display:flex;align-items:center;gap:7px;white-space:nowrap;min-width:0}
+.site-header .brand b{font-size:19px;letter-spacing:-.5px;line-height:1;font-weight:800;color:#111}
+.site-header .brand em{font-style:normal;color:#2563eb}
+.site-header .brand .brand-dot{width:4px;height:4px;border-radius:50%;background:#9ca3af;flex:none}
+.site-header .brand small{font-size:13px;color:#6b7280;font-weight:400;line-height:1.3;white-space:nowrap}
+.site-header .header-actions{display:flex;flex:none;align-items:center;gap:6px}
+.site-header .share-button{box-sizing:border-box;width:44px;height:44px;border:1px solid transparent;border-radius:10px;background:transparent;display:inline-flex;align-items:center;justify-content:center;color:#52525b;flex:none;cursor:pointer;padding:0;text-decoration:none;transition:color .15s,border-color .15s}
+.site-header .share-button:hover{color:#2563eb;border-color:#e5e7eb}
+.site-header .share-button svg{width:20px;height:20px;display:block}
+@media (max-width:760px){.header-inner{box-sizing:border-box;gap:8px;padding:8px 12px}.site-header .brand{gap:8px}.site-header .brand img{width:32px;height:32px}.site-header .brand>span{gap:6px}.site-header .brand b{font-size:18px}.site-header .brand small{font-size:12px}.site-header .header-actions{gap:2px}}
+@media (max-width:360px){.header-inner{box-sizing:border-box;gap:6px;padding-left:10px;padding-right:10px}.site-header .brand{gap:6px}.site-header .brand>span{gap:5px}.site-header .brand b{font-size:17px}.site-header .brand small{font-size:11px}}
+.sites-wrap{position:relative;display:flex}
+.sites-menu{position:absolute;right:0;top:50px;width:136px;padding:6px;background:#fff;border:1px solid #e4e4e7;border-radius:12px;box-shadow:0 4px 14px rgba(32,33,36,.12);z-index:120}
+.sites-menu[hidden]{display:none}
+.sites-menu a{display:flex;align-items:center;min-height:38px;padding:0 10px;border-radius:8px;color:#27272a;font-size:13px;text-decoration:none;white-space:nowrap}
+.sites-menu a:hover,.sites-menu a:focus-visible{background:#f4f4f5;outline:none}
+.uft{margin-top:48px;border-top:1px solid #e5e7eb;padding:24px 16px 28px;text-align:center;font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei","Segoe UI",sans-serif;line-height:1.75;color:#6b7280;background:#fff}
+.uft-row{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 20px;margin:0 0 12px;font-size:14px}
+.uft-row a{color:#374151;text-decoration:none;font-weight:400}
+.uft-copy{margin:0;font-size:12px;color:#6b7280}
+</style>
+<style>
+@media (min-width:768px){.app-shell{max-width:760px}}
+@media (min-width:1024px){.app-shell{max-width:960px}.home-grid{grid-template-columns:repeat(8,1fr)}}
+@media (min-width:1280px){.app-shell{max-width:1040px}}
+@media (min-width:768px){.poster-gallery{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}}
+body{padding-bottom:0}
+.back-top{right:16px;bottom:24px}
+.uft{margin-top:0}
+</style>
 </head>
 <body>
   <div class="app-shell">
-    <header class="app-header">
-      <div class="header-inner">
-        <button class="header-location" id="topLinksToggle" type="button" aria-label="打开顶部快捷导航" aria-expanded="false">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 1 1 18 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-          <span>纽约</span>
-          <svg class="chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg>
-        </button>
-
-        <a class="header-logo" href="https://ny.openaa.com/" aria-label="OpenAA 首页">
-          <img src="https://img.openaa.com/logo.png" alt="OpenAA" />
-          <span class="header-logo-text"><span class="logo-blue">Open</span><span class="logo-dark">AA</span></span>
-        </a>
-
-        <div class="header-actions">
-          <a class="round-btn" href="https://ny.openaa.com/search" aria-label="搜索">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
-          </a>
-          <button class="round-btn" type="button" aria-label="分享" onclick="shareOpenAA()">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.59 13.51l6.83 3.98"/><path d="M15.41 6.51 8.59 10.49"/></svg>
-          </button>
-        </div>
-      </div>
-    </header>
-
-    <div class="top-links-panel" id="topLinksPanel" aria-label="顶部快捷导航">
-      <div class="top-links-scroller" id="topLinksScroller">
-        <a class="top-link-chip" href="https://ny.openaa.com/navigation" target="_self">导航</a>
-        <a class="top-link-chip" href="https://ny.openaa.com/dmv" target="_self">DMV</a>
-        <a class="top-link-chip" href="https://ny.openaa.com/jobs" target="_self">招聘</a>
-        <a class="top-link-chip" href="https://ny.openaa.com/housing" target="_self">房屋</a>
-        <a class="top-link-chip" href="https://ny.openaa.com/secondhand" target="_self">二手</a>
-        <a class="top-link-chip" href="https://ny.openaa.com/news" target="_self">新闻</a>
-        <a class="top-link-chip" href="https://ny.openaa.com/services" target="_self">本地服务</a>
-      </div>
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" href="/share/" aria-label="OpenAA 海报图库">
+      <img src="https://img.openaa.com/logo.png" width="34" height="34" alt="OpenAA" />
+      <span class="brand-name"><b><em>Open</em>AA</b><i class="brand-dot" aria-hidden="true"></i><small>海报图库</small></span>
+    </a>
+    <div class="header-actions">
+      <div class="sites-wrap"><button class="share-button" type="button" data-sites-btn aria-label="OpenAA 家族站点" title="OpenAA 家族站点" aria-expanded="false" aria-controls="sitesMenu"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="3" width="7" height="7" rx="1.5"></rect><rect x="14" y="14" width="7" height="7" rx="1.5"></rect><rect x="3" y="14" width="7" height="7" rx="1.5"></rect></svg></button><nav class="sites-menu" id="sitesMenu" aria-label="OpenAA 家族站点" hidden><a href="https://openaa.com/" target="_blank" rel="noopener">OpenAA</a><a href="https://go.openaa.com/" target="_blank" rel="noopener">Go导航</a><a href="https://en.openaa.com/" target="_blank" rel="noopener">EN英语</a><a href="https://dmv.openaa.com/" target="_blank" rel="noopener">DMV题库</a><a href="https://tools.openaa.com/" target="_blank" rel="noopener">Tools工具</a><a href="https://number.openaa.com/" target="_blank" rel="noopener">Number手机靓号</a></nav></div>
+      <button class="share-button" type="button" data-share aria-label="分享" title="分享"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="3"></circle><circle cx="6" cy="12" r="3"></circle><circle cx="18" cy="19" r="3"></circle><path d="m8.7 10.7 6.6-4.4"></path><path d="m8.7 13.3 6.6 4.4"></path></svg></button>
     </div>
+  </div>
+</header>
+    
 
-    <div class="header-spacer"></div>
+    
+
+    
 
     <main>
       <section class="banner-section" id="bannerSection" aria-label="OpenAA 广告轮播">
@@ -883,23 +899,10 @@
     </main>
   </div>
 
-  <nav class="bottom-nav" role="navigation" aria-label="底部导航">
-    <a href="https://ny.openaa.com/" class="bottom-nav-item active" target="_self">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg><span>首页</span>
-    </a>
-    <a href="https://ny.openaa.com/jobs" class="bottom-nav-item" target="_self">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2"/></svg><span>招聘</span>
-    </a>
-    <a href="https://ny.openaa.com/housing" class="bottom-nav-item" target="_self">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/></svg><span>房屋</span>
-    </a>
-    <a href="https://ny.openaa.com/news" class="bottom-nav-item" target="_self">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-2 2Z"/><path d="M4 22a2 2 0 0 1-2-2v-9c0-1.1.9-2 2-2h2"/><path d="M18 14h-8"/><path d="M15 18h-5"/><path d="M10 6h8v4h-8z"/></svg><span>新闻</span>
-    </a>
-    <a href="https://ny.openaa.com/profile" class="bottom-nav-item" target="_self">
-      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg><span>我的</span>
-    </a>
-  </nav>
+  <footer class="uft">
+  <nav class="uft-row" aria-label="OpenAA 家族站点"><a href="https://openaa.com/" target="_blank" rel="noopener">OpenAA</a><a href="https://go.openaa.com/" target="_blank" rel="noopener">Go导航</a><a href="https://en.openaa.com/" target="_blank" rel="noopener">EN英语</a><a href="https://dmv.openaa.com/" target="_blank" rel="noopener">DMV题库</a><a href="https://tools.openaa.com/" target="_blank" rel="noopener">Tools工具</a><a href="https://number.openaa.com/" target="_blank" rel="noopener">Number手机靓号</a></nav>
+  <p class="uft-copy">© 2026 OpenAA · 海报图库 · 纽约华人生活入口图片素材</p>
+</footer>
 
   <button class="back-top" id="backTop" type="button" aria-label="回到顶部">
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
@@ -1234,5 +1237,9 @@
     initTopLinksFromApp();
     initLatestStripFromApp();
   </script>
+<script>
+(function(){var b=document.querySelector('[data-sites-btn]'),m=document.getElementById('sitesMenu');if(!b||!m)return;function close(){m.hidden=true;b.setAttribute('aria-expanded','false')}b.addEventListener('click',function(e){e.stopPropagation();var open=m.hidden;m.hidden=!open;b.setAttribute('aria-expanded',String(open))});document.addEventListener('click',function(e){if(!m.hidden&&!m.contains(e.target))close()});document.addEventListener('keydown',function(e){if(e.key==='Escape')close()});m.addEventListener('click',function(e){if(e.target.closest('a'))close()})})();
+(function(){document.querySelectorAll('[data-share]').forEach(function(btn){btn.addEventListener('click',function(){var data={title:document.title,text:document.title,url:location.href};if(navigator.share){navigator.share(data).catch(function(){});}else if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(location.href).catch(function(){});}});});})();
+</script>
 </body>
 </html>
